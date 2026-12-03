@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>油管视频转播客</title>
+    <link>https://youtube.com/playlist?list=PL1B2Ql_olb1yr698ZIM8z6Oewp639b78L</link>
+    <description>油管视频转播客 的 YouTube 播放列表音频版，每周更新。</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Mon, 30 Nov 2026 16:50:10 +0800</lastBuildDate>
+    <itunes:author>油管视频转播客</itunes:author>
+    <itunes:summary>油管视频转播客 的 YouTube 播放列表音频版，每周更新。</itunes:summary>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://lufanghong-commits.github.io/podcasts/playlist.jpg"/>
+    <item>
+      <title>民調狂贏17% 開票卻輸12萬 【沈伯洋的洋流 到底怎麼輸的？】</title>
+      <description>来自 YouTube 播放列表「油管视频转播客」的音频版：民調狂贏17% 開票卻輸12萬 【沈伯洋的洋流 到底怎麼輸的？】
+原视频：https://www.youtube.com/watch?v=WewIpaqfYyE</description>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
+      <enclosure url="https://lufanghong-commits.github.io/podcasts/playlist/WewIpaqfYyE.mp3" length="17599095" type="audio/mpeg"/>
+      <guid isPermaLink="false">WewIpaqfYyE</guid>
+      <itunes:duration>0:21:49</itunes:duration>
+    </item>
+  </channel>
+</rss>
