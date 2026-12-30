@@ -5,20 +5,29 @@
     <link>https://youtube.com/playlist?list=PL1B2Ql_olb1yr698ZIM8z6Oewp639b78L</link>
     <description>油管视频转播客 的 YouTube 播放列表音频版，每周更新。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:18:33 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:21:07 +0800</lastBuildDate>
     <itunes:author>油管视频转播客</itunes:author>
     <itunes:summary>油管视频转播客 的 YouTube 播放列表音频版，每周更新。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:image href="https://lufanghong-commits.github.io/podcasts/playlist.jpg"/>
     <item>
-      <title>民調狂贏17% 開票卻輸12萬 【沈伯洋的洋流 到底怎麼輸的？】</title>
-      <description>来自 YouTube 播放列表「油管视频转播客」的音频版：民調狂贏17% 開票卻輸12萬 【沈伯洋的洋流 到底怎麼輸的？】
-原视频：https://www.youtube.com/watch?v=WewIpaqfYyE</description>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <enclosure url="https://lufanghong-commits.github.io/podcasts/playlist/WewIpaqfYyE.mp3" length="17599095" type="audio/mpeg"/>
-      <guid isPermaLink="false">WewIpaqfYyE</guid>
-      <itunes:duration>0:21:49</itunes:duration>
+      <title>Papi酱在纽约住了3年，才看清阶级差距的残酷，中产集体的选择太现实！#窦文涛 #周轶君 #马未都 #许子东 #尹烨 #圆桌派 #圆桌派第八季</title>
+      <description>来自 YouTube 播放列表「油管视频转播客」的音频版：Papi酱在纽约住了3年，才看清阶级差距的残酷，中产集体的选择太现实！#窦文涛 #周轶君 #马未都 #许子东 #尹烨 #圆桌派 #圆桌派第八季
+原视频：https://www.youtube.com/watch?v=UDh-rvkO5Q4</description>
+      <pubDate>Tue, 03 Nov 2026 08:00:00 +0800</pubDate>
+      <enclosure url="https://lufanghong-commits.github.io/podcasts/playlist/UDh-rvkO5Q4.mp3" length="33442378" type="audio/mpeg"/>
+      <guid isPermaLink="false">UDh-rvkO5Q4</guid>
+      <itunes:duration>0:53:51</itunes:duration>
+    </item>
+    <item>
+      <title>普林斯頓女博士機場遭ICE逮捕，天才學霸人設崩塌？金融詐騙、學術造假與棒打鴛鴦連環反轉【M2檔案】</title>
+      <description>来自 YouTube 播放列表「油管视频转播客」的音频版：普林斯頓女博士機場遭ICE逮捕，天才學霸人設崩塌？金融詐騙、學術造假與棒打鴛鴦連環反轉【M2檔案】
+原视频：https://www.youtube.com/watch?v=MDftMTwcRcg</description>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0800</pubDate>
+      <enclosure url="https://lufanghong-commits.github.io/podcasts/playlist/MDftMTwcRcg.mp3" length="23882799" type="audio/mpeg"/>
+      <guid isPermaLink="false">MDftMTwcRcg</guid>
+      <itunes:duration>0:27:13</itunes:duration>
     </item>
   </channel>
 </rss>
