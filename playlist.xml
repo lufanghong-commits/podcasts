@@ -5,7 +5,7 @@
     <link>https://youtube.com/playlist?list=PL1B2Ql_olb1yr698ZIM8z6Oewp639b78L</link>
     <description>油管视频转播客 的 YouTube 播放列表音频版，每周更新。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:21:07 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:23:21 +0800</lastBuildDate>
     <itunes:author>油管视频转播客</itunes:author>
     <itunes:summary>油管视频转播客 的 YouTube 播放列表音频版，每周更新。</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
@@ -28,6 +28,15 @@
       <enclosure url="https://lufanghong-commits.github.io/podcasts/playlist/MDftMTwcRcg.mp3" length="23882799" type="audio/mpeg"/>
       <guid isPermaLink="false">MDftMTwcRcg</guid>
       <itunes:duration>0:27:13</itunes:duration>
+    </item>
+    <item>
+      <title>峰哥对AI的认知，比大部分人高</title>
+      <description>来自 YouTube 播放列表「油管视频转播客」的音频版：峰哥对AI的认知，比大部分人高
+原视频：https://www.youtube.com/watch?v=RIorg6Ar5Uc</description>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0800</pubDate>
+      <enclosure url="https://lufanghong-commits.github.io/podcasts/playlist/RIorg6Ar5Uc.mp3" length="52720179" type="audio/mpeg"/>
+      <guid isPermaLink="false">RIorg6Ar5Uc</guid>
+      <itunes:duration>1:08:32</itunes:duration>
     </item>
   </channel>
 </rss>
